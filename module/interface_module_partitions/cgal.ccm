@@ -117,7 +117,6 @@ export {
     using ::CGAL::FACET_VERTICES_ON_SAME_SURFACE_PATCH;
     using ::CGAL::FACET_VERTICES_ON_SAME_SURFACE_PATCH_WITH_ADJACENCY_CHECK;
     using ::CGAL::FACET_VERTICES_ON_SURFACE;
-    using ::CGAL::Implicit_surface_3;
     using ::CGAL::Kernel_traits;
     using ::CGAL::Labeled_mesh_domain_3;
     using ::CGAL::Mesh_complex_3_in_triangulation_3;
