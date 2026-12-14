@@ -14,9 +14,9 @@
 
 #include <deal.II/cgal/surface_mesh.h>
 
-#include <CGAL/Exact_predicates_exact_constructions_kernel.h>
-#include <CGAL/Simple_cartesian.h>
-#include <CGAL/Surface_mesh/Surface_mesh.h>
+#include <CGAL/Exact_predicates_exact_constructions_kernel.h> // Do not convert for module purposes
+#include <CGAL/Simple_cartesian.h> // Do not convert for module purposes
+#include <CGAL/Surface_mesh/Surface_mesh.h> // Do not convert for module purposes
 
 
 DEAL_II_NAMESPACE_OPEN

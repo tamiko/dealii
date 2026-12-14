@@ -24,33 +24,33 @@
 #include <algorithm>
 
 DEAL_II_DISABLE_EXTRA_DIAGNOSTICS
-#include <CGAL/Boolean_set_operations_2.h>
+#include <CGAL/Boolean_set_operations_2.h> // Do not convert for module purposes
 DEAL_II_ENABLE_EXTRA_DIAGNOSTICS
 
 #include <deal.II/cgal/utilities.h>
 
-#include <CGAL/Cartesian.h>
-#include <CGAL/Circular_kernel_intersections.h>
-#include <CGAL/Constrained_Delaunay_triangulation_2.h>
-#include <CGAL/Delaunay_mesh_face_base_2.h>
-#include <CGAL/Delaunay_mesh_size_criteria_2.h>
-#include <CGAL/Delaunay_mesher_2.h>
-#include <CGAL/Delaunay_triangulation_2.h>
-#include <CGAL/Exact_predicates_exact_constructions_kernel_with_sqrt.h>
-#include <CGAL/Kernel_traits.h>
-#include <CGAL/Polygon_2.h>
-#include <CGAL/Polygon_with_holes_2.h>
-#include <CGAL/Projection_traits_xy_3.h>
-#include <CGAL/Segment_3.h>
-#include <CGAL/Simple_cartesian.h>
-#include <CGAL/Surface_mesh/Surface_mesh.h>
-#include <CGAL/Tetrahedron_3.h>
-#include <CGAL/Triangle_2.h>
-#include <CGAL/Triangle_3.h>
-#include <CGAL/Triangulation_2.h>
-#include <CGAL/Triangulation_3.h>
-#include <CGAL/Triangulation_face_base_with_id_2.h>
-#include <CGAL/Triangulation_face_base_with_info_2.h>
+#include <CGAL/Cartesian.h> // Do not convert for module purposes
+#include <CGAL/Circular_kernel_intersections.h> // Do not convert for module purposes
+#include <CGAL/Constrained_Delaunay_triangulation_2.h> // Do not convert for module purposes
+#include <CGAL/Delaunay_mesh_face_base_2.h> // Do not convert for module purposes
+#include <CGAL/Delaunay_mesh_size_criteria_2.h> // Do not convert for module purposes
+#include <CGAL/Delaunay_mesher_2.h>        // Do not convert for module purposes
+#include <CGAL/Delaunay_triangulation_2.h> // Do not convert for module purposes
+#include <CGAL/Exact_predicates_exact_constructions_kernel_with_sqrt.h> // Do not convert for module purposes
+#include <CGAL/Kernel_traits.h>          // Do not convert for module purposes
+#include <CGAL/Polygon_2.h>              // Do not convert for module purposes
+#include <CGAL/Polygon_with_holes_2.h>   // Do not convert for module purposes
+#include <CGAL/Projection_traits_xy_3.h> // Do not convert for module purposes
+#include <CGAL/Segment_3.h>              // Do not convert for module purposes
+#include <CGAL/Simple_cartesian.h>       // Do not convert for module purposes
+#include <CGAL/Surface_mesh/Surface_mesh.h> // Do not convert for module purposes
+#include <CGAL/Tetrahedron_3.h>   // Do not convert for module purposes
+#include <CGAL/Triangle_2.h>      // Do not convert for module purposes
+#include <CGAL/Triangle_3.h>      // Do not convert for module purposes
+#include <CGAL/Triangulation_2.h> // Do not convert for module purposes
+#include <CGAL/Triangulation_3.h> // Do not convert for module purposes
+#include <CGAL/Triangulation_face_base_with_id_2.h> // Do not convert for module purposes
+#include <CGAL/Triangulation_face_base_with_info_2.h> // Do not convert for module purposes
 
 #include <optional>
 #include <variant>

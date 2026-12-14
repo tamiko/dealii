@@ -19,7 +19,7 @@
 #include <deal.II/grid/grid_tools_topology.h>
 #include <deal.II/grid/tria.h> //should be ok to delete is in grid tools
 
-#include <CGAL/Boolean_set_operations_2.h>
+#include <CGAL/Boolean_set_operations_2.h> // Do not convert for module purposes
 
 DEAL_II_NAMESPACE_OPEN
 
