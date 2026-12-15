@@ -507,6 +507,14 @@ function(deal_ii_add_test _category _test_name _comparison_file)
           ${TEST_LIBRARIES} ${TEST_LIBRARIES_${_build}}
           )
 
+        #
+        # Tests that import the C++20 module "dealii" have to be scanned
+        # for module dependencies:
+        #
+        if("${_file}" MATCHES "with_cxx20_module=(on|yes|true)")
+          set_target_properties(${_target} PROPERTIES CXX_SCAN_FOR_MODULES ON)
+        endif()
+
         set_property(TARGET ${_target} APPEND PROPERTY
           COMPILE_DEFINITIONS
             SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}"

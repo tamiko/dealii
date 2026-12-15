@@ -120,4 +120,14 @@ macro(deal_ii_setup_target _target)
   endif()
 
   target_link_libraries(${_target} ${DEAL_II_TARGET_${_build}})
+
+  #
+  # A translation unit can only import the C++20 module "dealii" if it is
+  # compiled with the same language dialect as the module interface unit.
+  # The latter is compiled without compiler specific language extensions
+  # (i.e., with -std=c++20 instead of -std=gnu++20).
+  #
+  if(DEAL_II_WITH_CXX20_MODULE)
+    set_target_properties(${_target} PROPERTIES CXX_EXTENSIONS OFF)
+  endif()
 endmacro()
