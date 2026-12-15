@@ -358,7 +358,7 @@ option(DEAL_II_WITH_COMPLEX_VALUES
 list(APPEND DEAL_II_FEATURES COMPLEX_VALUES)
 
 option(DEAL_II_WITH_CXX20_MODULE
-  "If set to ON, and if compiler, cmake, and build system are suitable, also build a C++20 style module that can be imported instead of using \#include directives. This will increase build time significantly."
+  "If set to ON, and if compiler, cmake, and build system are suitable, also provide a C++20 style module that can be imported instead of using \#include directives."
   OFF)
 mark_as_advanced(DEAL_II_WITH_CXX20_MODULE)
 

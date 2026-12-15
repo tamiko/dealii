@@ -63,6 +63,14 @@ if(POLICY CMP0219)
   cmake_policy(SET CMP0219 OLD)
 endif()
 
+if(POLICY CMP0118)
+  # Introduced in CMake 3.20: The GENERATED source file property is
+  # visible in all directories. We need this for the generated C++20
+  # module interface unit that is created in the module/ subdirectory but
+  # added to the library targets defined in the source/ subdirectory.
+  cmake_policy(SET CMP0118 NEW)
+endif()
+
 list(APPEND CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/cmake/modules/)
 
 #
@@ -168,8 +176,8 @@ endif()
 
 # Now that we have collected information about the configuration
 # and the bundled directory, set up the compilation of the
-# library from the files in the source/ directory, as well as the
-# C++20 module:
+# library from the files in the source/ directory, and add the C++20
+# module interface unit to the library:
 add_subdirectory(source)
 add_subdirectory(module)
 

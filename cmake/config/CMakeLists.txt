@@ -28,10 +28,23 @@ set(_targets ${DEAL_II_TARGET_NAME})
 foreach(build ${DEAL_II_BUILD_TYPES})
   string(TOLOWER ${build} build_lowercase)
   list(APPEND _targets ${DEAL_II_TARGET_NAME}_${build_lowercase})
-  if(DEAL_II_WITH_CXX20_MODULE)
-    list(APPEND _targets ${DEAL_II_TARGET_NAME}_module_${build_lowercase})
-  endif()
 endforeach()
+
+#
+# If we build the C++20 module then the library targets also carry the
+# module interface units (and the header deal.II/macros.h):
+#
+set(_module_file_sets)
+if(DEAL_II_WITH_CXX20_MODULE)
+  set(_module_file_sets
+    FILE_SET module_interface_units
+      DESTINATION ${DEAL_II_INCLUDE_RELDIR}/deal.II/module
+    FILE_SET external_module_interface_units
+      DESTINATION ${DEAL_II_INCLUDE_RELDIR}/deal.II/module
+    FILE_SET module_headers
+      DESTINATION ${DEAL_II_INCLUDE_RELDIR}
+    )
+endif()
 
 if(CMAKE_VERSION VERSION_LESS 3.28)
   install(TARGETS ${_targets} ${DEAL_II_TARGETS} ${DEAL_II_TARGETS_DEBUG} ${DEAL_II_TARGETS_RELEASE}
@@ -48,25 +61,9 @@ else()
     RUNTIME DESTINATION ${DEAL_II_EXECUTABLE_RELDIR}
     LIBRARY DESTINATION ${DEAL_II_LIBRARY_RELDIR}
     ARCHIVE DESTINATION ${DEAL_II_LIBRARY_RELDIR}
-    FILE_SET external_module_interface_units_public
-      DESTINATION ${DEAL_II_INCLUDE_RELDIR}/deal.II/module
-    FILE_SET module_interface_units
-      DESTINATION ${DEAL_II_INCLUDE_RELDIR}/deal.II/module
+    ${_module_file_sets}
     FILE_SET headers
       DESTINATION ${DEAL_II_INCLUDE_RELDIR}
-    )
-endif()
-
-if(DEAL_II_WITH_CXX20_MODULE)
-  #
-  # The interface unit boost.ccm includes a helper header that is not part
-  # of any file set. Install it next to boost.ccm so that downstream
-  # projects can compile the interface unit.
-  #
-  install(FILES
-    ${CMAKE_SOURCE_DIR}/module/interface_module_partitions/boost_has_result_type.h
-    DESTINATION ${DEAL_II_INCLUDE_RELDIR}/deal.II/module
-    COMPONENT library
     )
 endif()
 

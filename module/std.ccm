@@ -11,20 +11,21 @@
 // -----------------------------------------------------------------------------
 
 
-// It is very inefficient in the module system to have repeated
-// #includes in many module partition files because when you 'import'
-// those partitions, you also have to load everything they
-// #included. In other words, you get the same content *many times*,
-// once from each imported partition, rather than only once via the
-// old-style #include system. We deal with this by wrapping all of
-// C++ headers into one partition that we can 'import' wherever we need.
 //
-// This file wraps 'namespace std'. It is loosely based on the
-// approach shown at
+// This file wraps 'namespace std' into the module dealii.external.std. It
+// is exported by the module dealii so that the standard library is
+// visible to everybody who writes 'import dealii;'. This is necessary
+// because name lookup in a template that is instantiated by an importer
+// only considers declarations that are visible to the importer: Without
+// the names exported below our own templates would, for example, fail
+// to compare a std::unique_ptr against a nullptr.
+//
+// The file is loosely based on the approach shown at
 //    https://github.com/davidstone/std_module
 // but it is a clean-room implementation in large part because we
 // use so many more functions than are exported in David Stone's
 // example.
+//
 
 module;
 
