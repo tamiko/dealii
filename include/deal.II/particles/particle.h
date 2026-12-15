@@ -682,7 +682,7 @@ namespace Particles
 
 } // namespace Particles
 
-DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
+DEAL_II_NAMESPACE_CLOSE
 
 
   namespace boost
@@ -716,7 +716,7 @@ DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
 } // namespace boost
 
 
-DEAL_II_NAMESPACE_OPEN // Do not convert for module purposes
+DEAL_II_NAMESPACE_OPEN
   DEAL_II_NAMESPACE_CLOSE
 
 #endif

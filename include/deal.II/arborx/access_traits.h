@@ -663,7 +663,7 @@ namespace ArborXWrappers
 } // namespace ArborXWrappers
 #endif
 
-DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
+DEAL_II_NAMESPACE_CLOSE
 
 
 /**
@@ -1427,7 +1427,7 @@ DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
 
 #endif
 
-DEAL_II_NAMESPACE_OPEN // Do not convert for module purposes
+DEAL_II_NAMESPACE_OPEN
   DEAL_II_NAMESPACE_CLOSE
 
 #endif

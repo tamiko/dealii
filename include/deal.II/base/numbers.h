@@ -158,7 +158,7 @@ abs(const adtl::adouble &x);
 #  endif
 #endif
 
-DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
+DEAL_II_NAMESPACE_CLOSE
 
   namespace std
 {
@@ -196,7 +196,7 @@ DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
     const ::dealii::VectorizedArray<Number, width> &);
 } // namespace std
 
-DEAL_II_NAMESPACE_OPEN // Do not convert for module purposes
+DEAL_II_NAMESPACE_OPEN
 
   /**
    * Namespace for the declaration of universal constants. Since the

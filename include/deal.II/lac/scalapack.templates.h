@@ -20,7 +20,7 @@
 // but to avoid it being completely empty to some of our scripts, we
 // need to make sure it opens and closes the namespace at least once.
 DEAL_II_NAMESPACE_OPEN
-DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
+DEAL_II_NAMESPACE_CLOSE
 
 
 #ifdef DEAL_II_WITH_SCALAPACK
@@ -2248,7 +2248,7 @@ psyevr(const char  *jobz,
 // This file does not actually import anything into namespace dealii,
 // but to avoid it being completely empty to some of our scripts, we
 // need to make sure it opens and closes the namespace at least once.
-DEAL_II_NAMESPACE_OPEN // Do not convert for module purposes
+DEAL_II_NAMESPACE_OPEN
   DEAL_II_NAMESPACE_CLOSE
 
 

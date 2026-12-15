@@ -19,31 +19,9 @@
 // Functions needed by the CGAL mesh generation utilities are inside
 #  include <deal.II/cgal/triangulation.h>
 
-
-//
-// The functions below instantiate templates from deal.II/cgal/utilities.h
-// that in turn instantiate CGAL templates. The latter rely on argument
-// dependent lookup of a large number of CGAL helper functions, which only
-// works if these are declared textually in this file. Thus, include all
-// required CGAL headers here and do not replace them by an import
-// statement when building the C++20 module.
-//
-#  include <CGAL/Complex_2_in_triangulation_3.h> // Do not convert for module purposes
-#  include <CGAL/Exact_predicates_exact_constructions_kernel.h> // Do not convert for module purposes
-#  include <CGAL/Exact_predicates_inexact_constructions_kernel.h> // Do not convert for module purposes
-#  include <CGAL/Implicit_surface_3.h>    // Do not convert for module purposes
-#  include <CGAL/Labeled_mesh_domain_3.h> // Do not convert for module purposes
-#  include <CGAL/Mesh_complex_3_in_triangulation_3.h> // Do not convert for module purposes
-#  include <CGAL/Mesh_criteria_3.h>      // Do not convert for module purposes
-#  include <CGAL/Mesh_triangulation_3.h> // Do not convert for module purposes
-#  include <CGAL/Polygon_mesh_processing/stitch_borders.h> // Do not convert for module purposes
-#  include <CGAL/Polygon_mesh_processing/triangulate_faces.h> // Do not convert for module purposes
-#  include <CGAL/Polyhedral_mesh_domain_with_features_3.h> // Do not convert for module purposes
-#  include <CGAL/Surface_mesh.h> // Do not convert for module purposes
-#  include <CGAL/Surface_mesh_default_triangulation_3.h> // Do not convert for module purposes
-#  include <CGAL/boost/graph/copy_face_graph.h> // Do not convert for module purposes
-#  include <CGAL/make_mesh_3.h>       // Do not convert for module purposes
-#  include <CGAL/make_surface_mesh.h> // Do not convert for module purposes
+#  include <CGAL/Exact_predicates_inexact_constructions_kernel.h>
+#  include <CGAL/Labeled_mesh_domain_3.h>
+#  include <CGAL/Mesh_triangulation_3.h>
 #endif
 
 

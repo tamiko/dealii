@@ -30,7 +30,7 @@ DEAL_II_ENABLE_EXTRA_DIAGNOSTICS
 
 
 DEAL_II_NAMESPACE_OPEN
-DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
+DEAL_II_NAMESPACE_CLOSE
 
   namespace boost
 {
@@ -137,7 +137,7 @@ DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
   } // namespace geometry
 } // namespace boost
 
-DEAL_II_NAMESPACE_OPEN // Do not convert for module purposes
+DEAL_II_NAMESPACE_OPEN
   DEAL_II_NAMESPACE_CLOSE
 
 #endif

@@ -406,7 +406,7 @@ namespace ChunkSparseMatrixIterators
 
 } // namespace ChunkSparseMatrixIterators
 
-DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
+DEAL_II_NAMESPACE_CLOSE
 
   namespace std
 {
@@ -422,7 +422,7 @@ DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
   };
 } // namespace std
 
-DEAL_II_NAMESPACE_OPEN // Do not convert for module purposes
+DEAL_II_NAMESPACE_OPEN
 
 
 

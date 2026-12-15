@@ -77,7 +77,7 @@ namespace Differentiation
 
 // Close the dealii namespace, but do not close the export{} block yet if we
 // are building C++20 modules:
-DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
+DEAL_II_NAMESPACE_CLOSE
 
 #ifdef DEAL_II_WITH_SYMENGINE
 
@@ -109,7 +109,7 @@ DEAL_II_NAMESPACE_CLOSE // Do not convert for module purposes
 
 // Re-open and then close the namespace, and this time also close the
 // export{} block if we are building C++20 modules:
-DEAL_II_NAMESPACE_OPEN // Do not convert for module purposes
+DEAL_II_NAMESPACE_OPEN
   DEAL_II_NAMESPACE_CLOSE
 
 #endif // dealii_differentiation_sd_symengine_types_h

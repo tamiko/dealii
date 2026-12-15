@@ -30,7 +30,7 @@
 // namespace std -- and then don't have access to macros. As a
 // consequence, we really do need the following #include, even when
 // building modules:
-#include <cstddef> // Do not convert for module purposes
+#include <cstddef>
 #include <iostream>
 #include <limits>
 #include <numeric>
