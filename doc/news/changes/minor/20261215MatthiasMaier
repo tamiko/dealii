@@ -1,0 +1,18 @@
+Changed: The C++20 module <code>dealii</code> (enabled with the CMake
+option <code>DEAL_II_WITH_CXX20_MODULE</code>) is no longer compiled into
+a separate library <code>libdeal_II_module</code>. The library is now
+compiled only once and the module consists of a single interface unit
+that makes all declarations available with the same symbol names that
+they have when using header files. Consequently, a project that uses
+<code>import dealii;</code> links against the same library, and the same
+CMake targets <code>dealii::dealii_debug</code> and
+<code>dealii::dealii_release</code>, as a project that uses header
+files; the targets <code>dealii::dealii_module_debug</code> and
+<code>dealii::dealii_module_release</code> no longer exist. Importing
+the module now also makes the declarations of the C++ standard library
+visible. Note that CMake only finds the module if a target links
+directly against one of the two library targets, which is what the macro
+<code>deal_ii_setup_target()</code> does; linking against the interface
+target <code>dealii::dealii</code> alone is not sufficient.
+<br>
+(Matthias Maier, 2026/12/15)
